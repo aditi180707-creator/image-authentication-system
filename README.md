@@ -1,4 +1,4 @@
-# AI Image Detection System
+# Image Authentication System
 ### National Digital Authenticity Bureau — AIDET v1.0
 
 A government-styled web application that analyzes images and determines whether they are **real (authentic)** or **AI-generated**.
